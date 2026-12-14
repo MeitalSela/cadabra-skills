@@ -11,7 +11,7 @@
 
 **Skills that make results you can post, not prompts you have to fix.**
 
-Thirty-eight skills for Claude, ChatGPT and Claude Code that run on the [Cadabra AI](https://www.livinginmovie.com) connector: films, viral remakes, micro dramas, music videos, UGC ads, product photoshoots, covers and decks, in Hebrew and English.
+Thirty-nine skills for Claude, ChatGPT and Claude Code that run on the [Cadabra AI](https://www.livinginmovie.com) connector: films, viral remakes, micro dramas, music videos, UGC ads, product photoshoots, covers and decks, in Hebrew and English.
 
 | Skill | What it makes |
 | --- | --- |
@@ -27,6 +27,7 @@ Thirty-eight skills for Claude, ChatGPT and Claude Code that run on the [Cadabra
 | `cadabra-campaign-launch` | One film into every cut, opening, cover and caption a launch needs |
 | `cadabra-family-animation` | An animated family film from your own photos, the character the same in every shot |
 | `cadabra-story-and-hooks` | Find the idea and the story for free: five ideas, the one-sentence story with its turn, a first frame that stops the scroll |
+| `cadabra-writers-room` | A festival or competition film from idea to shot list: five competing stories judged by four audiences, a twist, specialist passes, shots a juror rewinds and a hostile audit, lean on tokens by default |
 | `cadabra-content-month` | A month of posts as a consistent series with fixed slots, built from what already worked |
 | `cadabra-brand-and-cast` | One look image, saved characters and a saved style so everything matches |
 | `cadabra-photo-magic` | One photo into the viral looks people share: action figure, poster, trading card, stickers |
@@ -87,7 +88,7 @@ Reading, planning and checking are free. Anything that generates (pictures, vide
 
 **סקילים שמוציאים תוצאה שאפשר לפרסם, לא פרומפט שצריך לתקן.**
 
-38 סקילים ל-Claude, ל-ChatGPT ול-Claude Code שעובדים דרך הקונקטור של [Cadabra AI](https://www.livinginmovie.com): סרטים, רימייק לסרטון ויראלי, מיקרו דרמות, קליפים מוזיקליים, פרסומות UGC, צילומי מוצר, קאברים ומצגות, בעברית ובאנגלית.
+39 סקילים ל-Claude, ל-ChatGPT ול-Claude Code שעובדים דרך הקונקטור של [Cadabra AI](https://www.livinginmovie.com): סרטים, רימייק לסרטון ויראלי, מיקרו דרמות, קליפים מוזיקליים, פרסומות UGC, צילומי מוצר, קאברים ומצגות, בעברית ובאנגלית.
 
 ## למה התוצאות אחרות
 
